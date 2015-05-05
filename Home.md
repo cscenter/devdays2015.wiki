@@ -13,6 +13,8 @@ DevDays -- трех-дневный хакатон, целью которого �
 1. [Картонный робот под управлением Arduino и смартфона](https://github.com/edgarzhavoronkov/devdays2015-project/wiki/Project-description)
 1. [Spike](https://github.com/EduardovEduard/Spike/wiki)
 1. [Time tracker](https://github.com/sproshev/time-tracker/wiki)
+1. [Эстетическое оценивание фотографий](https://github.com/alprobit/aesthetic_asessment/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%22%D0%AD%D1%81%D1%82%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B9%22)
+1. [JS ray in javascript](https://github.com/matklad/jsray/wiki/JS-ray)
 
 ### Расписание
 
