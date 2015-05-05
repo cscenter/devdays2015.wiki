@@ -17,7 +17,7 @@ DevDays -- трех-дневный хакатон, целью которого �
 1. [JS ray in javascript](https://github.com/matklad/jsray/wiki/JS-ray)
 1. [Real Time Torrent](https://github.com/SergeyKrivohatskiy/real_time_torrent/wiki)
 1. [Синхронизация субтитров](https://github.com/avesloguzova/subsinchronize/wiki/Subtitles-synchronization)
-1. [indagym](https://github.com/adkozlov/indagym/wiki)
+1. [#indagym](https://github.com/adkozlov/indagym/wiki)
 
 ### Расписание
 
