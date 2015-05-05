@@ -12,10 +12,13 @@ DevDays -- трех-дневный хакатон, целью которого �
 
 1. [Картонный робот под управлением Arduino и смартфона](https://github.com/edgarzhavoronkov/devdays2015-project/wiki/Project-description)
 1. [Spike](https://github.com/EduardovEduard/Spike/wiki)
+  * сделали тест, написали физику
+  * строчек кода: ~500
+  * субъективная оценка: 15%
 1. [Time tracker](https://github.com/sproshev/time-tracker/wiki)
   * разобрались с API
-  * строчек кода
-  * реализованных функций 0
+  * строчек кода: 0
+  * реализованных функций: 0
   * субъективная оценка 15% ->50
 1. [Эстетическое оценивание фотографий](https://github.com/alprobit/aesthetic_asessment/wiki)
   * есть загрузка данных
