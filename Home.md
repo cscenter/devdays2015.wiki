@@ -11,6 +11,7 @@ DevDays -- трех-дневный хакатон, целью которого �
 ### Список проектов и участников
 
 1. [Картонный робот под управлением Arduino и смартфона](https://github.com/edgarzhavoronkov/devdays2015-project/wiki/Project-description)
+1. [Spike](https://github.com/EduardovEduard/Spike/wiki)
 
 ### Расписание
 
