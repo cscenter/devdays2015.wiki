@@ -18,6 +18,7 @@ DevDays -- трех-дневный хакатон, целью которого �
 1. [Real Time Torrent](https://github.com/SergeyKrivohatskiy/real_time_torrent/wiki)
 1. [Синхронизация субтитров](https://github.com/avesloguzova/subsinchronize/wiki/Subtitles-synchronization)
 1. [#indagym](https://github.com/adkozlov/indagym/wiki)
+1. [SoapNews](https://github.com/mylnikovorg/SoapNews/wiki/SoapNews)
 
 ### Расписание
 
