@@ -11,6 +11,9 @@ DevDays -- трех-дневный хакатон, целью которого �
 ### Список проектов
 
 1. [Картонный робот под управлением Arduino и смартфона](https://github.com/edgarzhavoronkov/devdays2015-project/wiki/Project-description)
+  * Собрана работающая схема с руками и глазами
+  * Реализовано управление с помощью usb-uart для рук
+  * Субъективная оценка 30%
 1. [Spike](https://github.com/EduardovEduard/Spike/wiki)
   * сделали тест, написали физику
   * строчек кода: ~500
@@ -20,16 +23,16 @@ DevDays -- трех-дневный хакатон, целью которого �
   * строчек кода: 0
   * реализованных функций: 0
   * субъективная оценка 15% ->50
-1. [Эстетическое оценивание фотографий](https://github.com/alprobit/aesthetic_asessment/wiki)
+1. +[Эстетическое оценивание фотографий](https://github.com/alprobit/aesthetic_asessment/wiki)
   * есть загрузка данных
   * строчек кода ~100
   * субъективная оценка 10% -> 60%
-1. [JS ray in javascript](https://github.com/matklad/jsray/wiki/JS-ray)
+1. +[JS ray in javascript](https://github.com/matklad/jsray/wiki/JS-ray)
   * реализованы вспомогательные библиотеки
   * функций 0
   * срок кода 118
   * субъективная оценка 15% ->60
-1. [Real Time Torrent](https://github.com/SergeyKrivohatskiy/real_time_torrent/wiki)
+1. -[Real Time Torrent](https://github.com/SergeyKrivohatskiy/real_time_torrent/wiki)
   * разобрались с FUSE, есть vfs
   * функций реализовано 2/4
   * строк кода 230
@@ -38,11 +41,15 @@ DevDays -- трех-дневный хакатон, целью которого �
   * изучили библиотеки, gSE не подойдет
   * строк кода 95
   * субъектинвая оценка 10% -> 60%
-1. [#indagym](https://github.com/adkozlov/indagym/wiki)
+1. +[#indagym](https://github.com/adkozlov/indagym/wiki)
   * проработаны сценарии, изучили соц. сети, прикрутили opencv
   * строк кода: ~1K 
   * субъективная оценка: 15% -> 52,5
 1. [SoapNews](https://github.com/mylnikovorg/SoapNews/wiki/SoapNews)
+  * Оптимизирован показ изображений. Работает быстрее и корректнее
+  * Не удалось реализовать автоматический экспорт
+  * строк кода: 40
+  * Субъективная оценка: 12%
 
 ### Расписание
 
