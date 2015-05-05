@@ -16,29 +16,29 @@ DevDays -- трех-дневный хакатон, целью которого �
   * разобрались с API
   * строчек кода
   * реализованных функций 0
-  * субъективная оценка 15%
+  * субъективная оценка 15% ->50
 1. [Эстетическое оценивание фотографий](https://github.com/alprobit/aesthetic_asessment/wiki)
   * есть загрузка данных
   * строчек кода ~100
-  * субъективная оценка 10%
+  * субъективная оценка 10% -> 60%
 1. [JS ray in javascript](https://github.com/matklad/jsray/wiki/JS-ray)
   * реализованы вспомогательные библиотеки
   * функций 0
   * срок кода 118
-  * субъективная оценка 15%
+  * субъективная оценка 15% ->60
 1. [Real Time Torrent](https://github.com/SergeyKrivohatskiy/real_time_torrent/wiki)
   * разобрались с FUSE, есть vfs
   * функций реализовано 2/4
   * строк кода 230
-  * субъективная оценка 15%
+  * субъективная оценка 15% -> 50% 
 1. [Синхронизация субтитров](https://github.com/avesloguzova/subsinchronize/wiki/Subtitles-synchronization)
   * изучили библиотеки, gSE не подойдет
   * строк кода 95
-  * субъектинвая оценка 10%
+  * субъектинвая оценка 10% -> 60%
 1. [#indagym](https://github.com/adkozlov/indagym/wiki)
   * проработаны сценарии, изучили соц. сети, прикрутили opencv
   * строк кода: ~1K 
-  * субъективная оценка: 15%
+  * субъективная оценка: 15% -> 52,5
 1. [SoapNews](https://github.com/mylnikovorg/SoapNews/wiki/SoapNews)
 
 ### Расписание
