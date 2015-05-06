@@ -45,7 +45,7 @@ DevDays -- трех-дневный хакатон, целью которого �
   * проработаны сценарии, изучили соц. сети, прикрутили opencv
   * строк кода: ~1K 
   * субъективная оценка: 15% -> 52,5
-1. + [SoapNews](https://github.com/mylnikovorg/SoapNews/wiki/SoapNews)
+1. **CANCELED** + [SoapNews](https://github.com/mylnikovorg/SoapNews/wiki/SoapNews)
   * Оптимизирован показ изображений. Работает быстрее и корректнее
   * Не удалось реализовать автоматический экспорт
   * строк кода: 40
