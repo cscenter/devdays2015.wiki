@@ -4,11 +4,11 @@ DevDays -- трех-дневный хакатон, целью которого �
 
 ### Победители и баллы (max 55)
 
-* 1 место: Spike -- 48 баллов
-* 2 место: Картонный робот -- 47 баллов
-* 3 место: Real Time Torrent -- 46 баллов
+* 1 место: [Spike](https://github.com/EduardovEduard/Spike/wiki) -- 48 баллов
+* 2 место: [Картонный робот под управлением Arduino и смартфона](https://github.com/edgarzhavoronkov/devdays2015-project/wiki/Project-description) -- 47 баллов
+* 3 место: [Real Time Torrent](https://github.com/SergeyKrivohatskiy/real_time_torrent/wiki) -- 46 баллов
 
-Полный список участников и победителей доступен на этой странице.
+Полный список участников и победителей доступен на [этой](https://github.com/cscenter/devdays2015/wiki/%D0%9E%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9) странице.
 
 ### Критерии успеха
 
